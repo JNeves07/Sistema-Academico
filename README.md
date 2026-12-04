@@ -1,5 +1,7 @@
 # Academia.NET
 
+> **Evolução do projeto:** as ideias de gestão acadêmica foram levadas para o módulo **Acadêmico** do [**Nebula**](https://github.com/JNeves07/Nebula), a plataforma modular em .NET 10. O Nebula reimplementa o domínio do zero; este repositório permanece como registro do experimento original.
+
 Sistema de console para cadastro e consulta de **alunos** e **professores**, refatorado com Arquitetura Limpa. As regras de negócio ficam no domínio, os casos de uso na camada de aplicação e a interface de console apenas coordena a interação com o usuário.
 
 ## Tecnologias
